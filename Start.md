@@ -1,13 +1,20 @@
-Welcome to the Open-LLM-VTuber wiki!
+---
+sidebar_position: 1
+---
 
 
-This is [[Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber)](https://github.com/t41372/Open-LLM-VTuber), an application that allows you to talk to any LLM by voice (hands free) locally with a Live2D talking face.
+
+Welcome, my guest.
+
+
+
+This is [Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber), an application that allows you to talk to any LLM by voice (hands free) locally with a Live2D talking face.
 
 
 
 > ⚠️ This project is in its early stages and is currently under **active development**. Features are unstable, code is messy, and breaking changes will occur. The main goal of this stage is to build a minimum viable prototype using technologies that are easy to integrate.
 
-> ⚠️ If you want to run this program on a server and access it remotely on your laptop, the microphone on the front end will only launch in a secure context (a.k.a. https or localhost). See [[MDN Web Doc](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia). Therefore, you might want to either configure https with a reverse proxy or launch the front end locally and connects to the server via websocket (untested). Open the `static/index.html` with your browser and set the ws url on the page.
+> ⚠️ If you want to run this program on a server and access it remotely on your laptop, the microphone on the front end will only launch in a secure context (a.k.a. https or localhost). See [MDN Web Doc](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia). Therefore, you might want to either configure https with a reverse proxy or launch the front end locally and connects to the server via websocket (untested). Open the `static/index.html` with your browser and set the ws url on the page.
 
 
 
@@ -63,7 +70,7 @@ This project was developed using Python `3.10.13`. Python 3.11 is tested. Some o
 
 > A Python virtual environment (venv) is a folder that contains the Python interpreter, third-party libraries, and other scripts. Venvs are isolated from other virtual environments, so changes to dependencies don't affect other virtual environments or system-wide libraries.
 >
-> -- [[dataquest](https://www.dataquest.io/blog/a-complete-guide-to-python-virtual-environments/)](https://www.dataquest.io/blog/a-complete-guide-to-python-virtual-environments/)
+> -- [dataquest](https://www.dataquest.io/blog/a-complete-guide-to-python-virtual-environments/)
 
 #### Why?
 
@@ -123,7 +130,7 @@ pip install -r requirements.txt # Run this in the project directory
 
 ## Step 4: Set up the LLM
 
-You need to have [[Ollama](https://github.com/jmorganca/ollama)](https://github.com/jmorganca/ollama) or any other OpenAI-API-Compatible backend ready and running. You can use llama.cpp, vLLM, LM Studio, groq, OpenAI, and so much more. 
+You need to have [Ollama](https://github.com/jmorganca/ollama) or any other OpenAI-API-Compatible backend ready and running. You can use llama.cpp, vLLM, LM Studio, groq, OpenAI, and so much more. 
 
 #### MemGPT
 
@@ -180,11 +187,11 @@ In general, here are the steps to set up a speech recognition:
 
 As of writing, this project supports the following ASR:
 
-- [[FunASR](https://github.com/modelscope/FunASR)](https://github.com/modelscope/FunASR), which support [[SenseVoiceSmall](https://github.com/FunAudioLLM/SenseVoice)](https://github.com/FunAudioLLM/SenseVoice) and some other models. (~~Local~~ Currently requires an internet connection for loading. Compute locally)
-- [[Faster-Whisper](https://github.com/SYSTRAN/faster-whisper)](https://github.com/SYSTRAN/faster-whisper) (Local)
-- [[Whisper-CPP](https://github.com/ggerganov/whisper.cpp)](https://github.com/ggerganov/whisper.cpp) using the python binding [[pywhispercpp](https://github.com/abdeladim-s/pywhispercpp)](https://github.com/abdeladim-s/pywhispercpp) (Local, mac GPU acceleration can be configured)
-- [[Whisper](https://github.com/openai/whisper)](https://github.com/openai/whisper) (local)
-- [[Azure Speech Recognition](https://azure.microsoft.com/en-us/products/ai-services/speech-to-text)](https://azure.microsoft.com/en-us/products/ai-services/speech-to-text) (API Key required)
+- [FunASR](https://github.com/modelscope/FunASR), which support [SenseVoiceSmall](https://github.com/FunAudioLLM/SenseVoice) and some other models. (~~Local~~ Currently requires an internet connection for loading. Compute locally)
+- [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) (Local)
+- [Whisper-CPP](https://github.com/ggerganov/whisper.cpp) using the python binding [pywhispercpp](https://github.com/abdeladim-s/pywhispercpp) (Local, mac GPU acceleration can be configured)
+- [Whisper](https://github.com/openai/whisper) (local)
+- [Azure Speech Recognition](https://azure.microsoft.com/en-us/products/ai-services/speech-to-text) (API Key required)
 
 #### Some recommendations:
 
@@ -214,12 +221,12 @@ In general, here are the steps to set up a text to speech service:
 
 Here are some supported TTS as of writing:
 
-- [[py3-tts](https://github.com/thevickypedia/py3-tts)](https://github.com/thevickypedia/py3-tts) (Local, it uses your system's default TTS engine)
-- [[bark](https://github.com/suno-ai/bark)](https://github.com/suno-ai/bark) (Local, very resource-consuming)
-- [[CosyVoice](https://github.com/FunAudioLLM/CosyVoice)](https://github.com/FunAudioLLM/CosyVoice) (Local, very resource-consuming)
+- [py3-tts](https://github.com/thevickypedia/py3-tts) (Local, it uses your system's default TTS engine)
+- [bark](https://github.com/suno-ai/bark) (Local, very resource-consuming)
+- [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) (Local, very resource-consuming)
 - MeloTTS (local, fast)
-- [[Edge TTS](https://github.com/rany2/edge-tts)](https://github.com/rany2/edge-tts) (online, no API key required)
-- [[Azure Text-to-Speech](https://azure.microsoft.com/en-us/products/ai-services/text-to-speech)](https://azure.microsoft.com/en-us/products/ai-services/text-to-speech) (online, API Key required)
+- [Edge TTS](https://github.com/rany2/edge-tts) (online, no API key required)
+- [Azure Text-to-Speech](https://azure.microsoft.com/en-us/products/ai-services/text-to-speech) (online, API Key required)
 
 
 
@@ -249,3 +256,14 @@ Some related settings in `conf.yaml` you might be interested:
 
 
 Run `main.py` with Python. Some models will be downloaded during your first launch, which may take a while.
+
+
+
+
+
+
+
+
+
+
+
