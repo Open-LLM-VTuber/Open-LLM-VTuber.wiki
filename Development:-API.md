@@ -10,7 +10,7 @@ API
 
 ### Audio
 
-~~~json
+~~~python
 {
   type: "audio",
   audio: "data...base64 audio",
@@ -31,7 +31,7 @@ API
 
 ### Set Model
 
-~~~json
+~~~python
 {
 	type: "set-model",
 	text: {}
@@ -44,7 +44,7 @@ API
 
 ### Send Full text to be displayed as a subtitle
 
-~~~json
+~~~python
 {
 	type: "full-text",
 	text: "some message"
@@ -57,7 +57,7 @@ API
 
 ### Set Expression
 
-~~~json
+~~~python
 {
 	type: "expression",
 	text: ""
@@ -70,7 +70,7 @@ API
 
 ### Control Signals
 
-~~~json
+~~~python
 {
 	type: "control",
 	text: ""
