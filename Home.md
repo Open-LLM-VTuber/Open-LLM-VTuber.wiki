@@ -2,7 +2,7 @@ Welcome
 
 
 
-This is [Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber), an application that allows you to talk to any LLM by voice (hands free) locally with a Live2D talking face.
+This is [Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber), an application that allows you to talk to (and interrupt) any LLM by voice (hands-free) locally with a Live2D talking face.
 
 
 
@@ -42,9 +42,9 @@ All of the settings are in `conf.yaml`. You can (and probably will) do many thin
 
 
 
-## Step 1: Clone the repo
+## Step 1: Download the repo
 
-Find a good spot in your computer and clone the repository
+Find a good spot in your computer and clone the repository or download the latest release.
 
 ~~~sh
 git clone https://github.com/t41372/Open-LLM-VTuber
@@ -231,10 +231,11 @@ Here are some supported TTS as of writing:
 For now, if you are using live2D and everything we mentioned above, here are the steps to run the program:
 
 1. Run `server.py`
-2. Open `localhost:8000` with your browser
-3. Run `main.py`
+2. Open `localhost:12393` with your browser (default but you can change it in conf.yaml)
+3. ~~Run `main.py`~~ Talk to the LLM once the Live2D model is loaded.
 
-The launch process will be changed and simplified very soon.
+If you just want to talk and don't want the Live2D and browser that kind of stuff, you can just run the `main.py` for cli mode.
+
 
 Some related settings in `conf.yaml` you might be interested:
 
@@ -248,8 +249,7 @@ Some related settings in `conf.yaml` you might be interested:
 - and `VERBOSE`
 
 
-
-Run `main.py` with Python. Some models will be downloaded during your first launch, which may take a while.
+Some models will be downloaded during your first launch, which may take a while.
 
 
 
