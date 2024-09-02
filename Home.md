@@ -232,7 +232,8 @@ For now, if you are using live2D and everything we mentioned above, here are the
 
 1. Run `server.py`
 2. Open `localhost:12393` with your browser (default but you can change it in conf.yaml)
-3. ~~Run `main.py`~~ Talk to the LLM once the Live2D model is loaded.
+3. ~~Run `main.py`~~  (no longer needed)
+4. Talk to the LLM once the Live2D model is loaded.
 
 If you just want to talk and don't want the Live2D and browser that kind of stuff, you can just run the `main.py` for cli mode.
 
