@@ -84,13 +84,13 @@ To activate the virtual environment, run the following command:
 **On Windows**
 
 ```bash
-myenv\Scripts\activate
+open-llm-vtuber\Scripts\activate
 ```
 
 **On macOS/Linux**
 
 ```bash
-source myenv/bin/activate
+source open-llm-vtuber/bin/activate
 ```
 
 
