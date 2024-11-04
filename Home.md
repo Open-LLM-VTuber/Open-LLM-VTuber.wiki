@@ -20,6 +20,8 @@ This is [Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber), an applica
 
 Have `ffmpeg` installed on your computer.
 
+Python version >= 3.8 `(there are currently dependencies installation issues in Python 3.13. If you encounter that, just go 3.12 or lower and it should work)`
+
 
 
 ### Basic knowledge
