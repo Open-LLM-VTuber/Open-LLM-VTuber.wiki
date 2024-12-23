@@ -8,11 +8,11 @@ This is [Open-LLM-VTuber](https://github.com/t41372/Open-LLM-VTuber), an applica
 
 > ⚠️ This project is in its early stages and is currently under **active development**. Features are unstable, code is messy, and breaking changes will occur. The main goal of this stage is to build a minimum viable prototype using technologies that are easy to integrate.
 
-> ⚠️ If you want to run this program on a server and access it remotely on your laptop, the microphone on the front end will only launch in a secure context (a.k.a. https or localhost). See [MDN Web Doc](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia). Therefore, you might want to either configure https with a reverse proxy or launch the front end locally and connects to the server via websocket (untested). Open the `static/index.html` with your browser and set the ws url on the page.
+> ⚠️ If you want to run this program on a server and access it remotely on your laptop, the microphone on the front end will only launch in a secure context (a.k.a. https or localhost). See [MDN Web Doc](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia). Therefore, you might want to configure https with a reverse proxy or launch the front end locally and connect to the server via websocket (untested). Open the `static/index.html` with your browser and set the ws URL on the page.
 
 
 
-⚠️ This project is not very easy to setup at this moment. The modularity and the fact that this is a Python project that uses a ton of AI stuffs that needs to be executed locally creates a lot of headaches. I'm working on an installation script with recommended configuration to simplified the process, but it's not complete yet.
+⚠️ This project is not very easy to set up at this moment. The modularity and the fact that this is a Python project that uses a ton of AI stuff that needs to be executed locally creates a lot of headaches. I'm working on an installation script with recommended configuration to simplify the process, but it's not complete yet.
 
 
 
@@ -33,7 +33,7 @@ All of the settings are in `conf.yaml`. You can (and probably will) do many thin
 ## Setup steps
 
 1. Clone the repo
-2. [optional] create a virtual environment like conda or venv for this project
+2. [optional] Create a virtual environment like conda or venv for this project
 3. Install *basic* dependencies with `pip install -r requirements.txt`
 4. Setup the LLM
 5. Setup your desired ASR (Automatic Speech Recognition)
@@ -46,13 +46,13 @@ All of the settings are in `conf.yaml`. You can (and probably will) do many thin
 
 ## Step 1: Download the repo
 
-Find a good spot in your computer and clone the repository or download the latest release.
+Find a good spot on your computer and clone the repository or download the latest release.
 
 ~~~sh
 git clone https://github.com/t41372/Open-LLM-VTuber
 ~~~
 
-Nice. ~~now go to github and star this project if you haven't done so or you'll &*&Eujehruedjhnoeire4939*#pE$~~
+Nice. ~~now go to GitHub and star this project if you haven't done so or you'll &*&Eujehruedjhnoeire4939*#pE$~~
 
 
 
@@ -60,9 +60,9 @@ Nice. ~~now go to github and star this project if you haven't done so or you'll 
 
 It is optional, yet I *highly* recommend you to create a virtual environment for this project.
 
-This project was developed using Python `3.10.13`. Python 3.11 is tested. Some other versions will probably work too, but they are untested.
+This project was developed using Python `3.10.13`. Python 3.11 is tested. Some other versions will probably work, too, but they are untested.
 
-#### If you don't know what virtual environment is, here is a quick explaination:
+#### If you don't know what a virtual environment is, here is a quick explanation:
 
 > A Python virtual environment (venv) is a folder that contains the Python interpreter, third-party libraries, and other scripts. Venvs are isolated from other virtual environments, so changes to dependencies don't affect other virtual environments or system-wide libraries.
 >
@@ -70,11 +70,11 @@ This project was developed using Python `3.10.13`. Python 3.11 is tested. Some o
 
 #### Why?
 
-The reason why I highly recommend you use a virtual environment for this project is because this will make your life a ton easier. This project uses a lot of dependencies, and dependency conflicts happen very often. Use a virtual environment to isolate them saves your hair.
+The reason why I highly recommend you use a virtual environment for this project is that this will make your life a ton easier. This project uses a lot of dependencies, and dependency conflicts happen very often. Using a virtual environment to isolate them saves your hair.
 
 #### Venv
 
-If you don't know what conda is, we can use `venv`, which is built in to python and is pretty nice.
+If you don't know what conda is, we can use `venv`, which is built into Python and is pretty nice.
 
 ~~~bash
 # create a virtual environment
@@ -102,7 +102,7 @@ source open-llm-vtuber/bin/activate
 If you know what conda is, then you know what to do. Here is the command I personally use. If you don't know what conda is, I recommend you use `venv`.
 
 ~~~sh
-# create a conda environment in project directory
+# create a conda environment in the project directory
 conda create -p ./.conda python="3.10.4"
 # activate this environment
 conda activate ./.conda
@@ -130,13 +130,13 @@ You need to have [Ollama](https://github.com/jmorganca/ollama) or any other Open
 
 #### MemGPT
 
-If you want to use long-term memory with MemGPT, you will set MemGPT as your LLM backend instead of the ones mentioned above. Check out MemGPT section for more information (it's not very easy unless you already know how to run MemGPT, so I recommend you start with ollama or other OpenAI-Compatible LLM backend instead).
+If you want to use long-term memory with MemGPT, you will set MemGPT as your LLM backend instead of the ones mentioned above. Check out MemGPT section for more information (it's not very easy unless you already know how to run MemGPT, so I recommend you start with ollama or other OpenAI-Compatible LLM backends instead).
 
 
 
 #### Ollama and OpenAI Compatible LLM Backend
 
-Prepare the LLM of your choice and have the LLM inference server like ollama running. 
+Prepare an LLM you like and have a running LLM inference server like ollama. 
 
 In `conf.yaml` file, under the option `ollama`, you can edit the configuration for all OpenAI Compatible LLM inference backend.
 
@@ -167,15 +167,15 @@ If you don't use `LLM_API_KEY`, `ORGANIZATION_ID`, and `PROJECT_ID`, just leave 
 
 
 
-If you are so excited right now that you want to try this project without voice interactions, you can set `LIVE2D`, `VOICE_INPUT_ON`, and `TTS_ON` to `False` in the `conf.yaml` to talk with the LLM by typing with no voice nor Live2D. Remeber to turn them back on later on.
+~~If you are so excited right now that you want to try this project without voice interactions, you can set `LIVE2D`, `VOICE_INPUT_ON`, and `TTS_ON` to `False` in the `conf.yaml` to talk with the LLM by typing with no voice nor Live2D. Remember to turn them back on later on.~~ Don't change the `LIVE2D`, `VOICE_INPUT_ON`, and `TTS_ON` options. These options were designed for CLI mode, which will be removed in the next major version `v1.0.0`. The `LIVE2D` options was deprecated and made useless since `v0.2.0`, and after the release of `v0.4.0`, users can now directly interact with text in the browser, which makes the `VOICE_INPUT_ON` options useless. Using the web frontend with these options may lead to unpredictable outcomes. Luckily, those options along with the CLI mode will be removed in the next major version `v1.0.0`, and the whole documentation will be rewritten, so yeah, there should be less confusion in the future.
 
 
 
 ## Step 5: Set up Automatic Speech Recognition (ASR)
 
-This project supports a number of speech recognition. Check out the ASR section for installation instructions. 
+This project supports many different speech recognition models and providers. Check out the ASR section for installation instructions. 
 
-In general, here are the steps to set up a speech recognition:
+In general, here are the steps to set up speech recognition:
 
 1. Install the dependencies
 2. Edit the configurations of the ASR you use in `conf.yaml`. You can usually change the language or model there if supported.
@@ -199,7 +199,7 @@ You can also use Azure Speech Recognition if you happen to have the API key.
 
 
 
->  ⚠️  If you want to run this application (the server) inside a container or on a remote machine and access the webui with local device, you need to turn `MIC_IN_BROWSER` to True in the `conf.yaml`. There are more things you need to consider and it's at the top of this page.
+>  ⚠️  If you want to run this application (the server) inside a container or on a remote machine and access the webui with local device, you need to turn `MIC_IN_BROWSER` to True in the `conf.yaml`. There are more things you need to consider, and it's at the top of this page.
 
 
 
@@ -209,7 +209,7 @@ You can also use Azure Speech Recognition if you happen to have the API key.
 
 Check out TTS section for instruction of setting up the TTS you want.
 
-In general, here are the steps to set up a text to speech service:
+In general, here are the steps to set up a text-to-speech service:
 
 1. Install the dependencies
 2. Edit the configurations of the TTS you use in `conf.yaml`. You can usually change the language or speakers there if supported.
@@ -242,7 +242,7 @@ If you just want to talk and don't want the Live2D and browser that kind of stuf
 
 Some related settings in `conf.yaml` you might be interested:
 
-- Turn off the live2D (and the webui so you don't need the server.py) at `LIVE2D`
+- Turn off the live2D (and the web UI so you don't need the server.py) at `LIVE2D`
 - Turn off Speech Recognition and start typing in the terminal at `VOICE_INPUT_ON`
 - Let the mic listen in the browser instead of the terminal at `MIC_IN_BROWSER`
 - Turn off TTS at `TTS_ON`
