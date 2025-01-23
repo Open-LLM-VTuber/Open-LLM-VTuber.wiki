@@ -1,3 +1,15 @@
+====================!!!!!========================
+
+⚠️ **Version Notice: This Wiki is DEPRECATED**
+
+- This documentation is specifically for version **`v0.5.2`** and earlier.
+- For documentation related to **`v1.0.0`** and newer versions, please [visit the NEW documentation site](https://open-llm-vtuber.github.io/).
+
+
+====================!!!!!========================
+
+
+
 > ⚠️ The API format has been changed and is **currently** under changed as well. Only the `Audio` API is not deprecated and is unlikely to be changed at this point.
 
 API
