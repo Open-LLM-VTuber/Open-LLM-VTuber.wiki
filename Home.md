@@ -1,3 +1,14 @@
+====================!!!!!========================
+
+⚠️ **Version Notice: This Wiki is DEPRECATED**
+
+- This documentation is specifically for version **`v0.5.2`** and earlier.
+- For documentation related to **`v1.0.0`** and newer versions, please [visit the NEW documentation site](https://open-llm-vtuber.github.io/).
+
+
+====================!!!!!========================
+
+
 Welcome
 
 
